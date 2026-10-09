@@ -12,9 +12,10 @@ Reverse engineering workspace for Obsidian — decompiled bundles, static analys
 | Path | Description |
 |------|-------------|
 | `reverse-engineering/` | All RE artifacts: decompiled bundles, full analysis report, and step-by-step replication guide |
-| `main.js` | HTML + React Renderer Obsidian plugin |
-| `manifest.json` | Plugin manifest |
-| `styles.css` | Plugin styles |
+| `plugin/` | Standalone plugin folder — copy this into your vault to install the HTML & React Renderer |
+| `main.js` | Plugin source (development copy, mirrors `plugin/main.js`) |
+| `manifest.json` | Plugin manifest (development copy) |
+| `styles.css` | Plugin styles (development copy) |
 | `test/` | Obsidian vault used for testing the plugin, with sample notes |
 
 ---

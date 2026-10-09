@@ -1,0 +1,31 @@
+.html-renderer-root {
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 4px;
+  padding: 8px;
+  overflow: auto;
+}
+
+.html-renderer-lp {
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 4px;
+  overflow: auto;
+}
+
+.html-renderer-error {
+  color: var(--color-red);
+  font-size: 12px;
+  margin: 4px 0;
+}
+
+.react-renderer-root {
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 4px;
+  padding: 8px;
+  overflow: auto;
+}
+
+.react-renderer-error {
+  color: var(--color-red);
+  font-size: 12px;
+  margin: 4px 0;
+}

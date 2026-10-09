@@ -1,0 +1,9 @@
+{
+  "id": "html-renderer",
+  "name": "HTML Renderer",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Renders ```html code blocks as live HTML in both Reading View and Live Preview.",
+  "author": "achyuthss",
+  "isDesktopOnly": false
+}

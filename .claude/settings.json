@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -c \"import sys,json; d=json.load(sys.stdin); print(d.get('tool_input',{}).get('file_path') or d.get('tool_response',{}).get('filePath') or '')\" | { read -r f; case \"$f\" in */reatry/main.js|*/reatry/styles.css) cp /home/achyuthss/Documents/reatry/main.js \"/home/achyuthss/Documents/Obsidian Vault/.obsidian/plugins/html-renderer/main.js\" && cp /home/achyuthss/Documents/reatry/styles.css \"/home/achyuthss/Documents/Obsidian Vault/.obsidian/plugins/html-renderer/styles.css\";; esac; } 2>/dev/null || true",
+            "statusMessage": "Syncing plugin to Obsidian vault..."
+          }
+        ]
+      }
+    ]
+  }
+}

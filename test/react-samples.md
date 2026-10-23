@@ -162,3 +162,98 @@ export default function Greeting() {
   );
 }
 ```
+
+### 7. Image generator
+
+
+```react
+const CodeReviewButton = ({ codeReviewUrl }) => {
+  const [isCodeReviewed, setIsCodeReviewed] = useState(false);
+  const [isCodeReviewPending, setIsCodeReviewPending] = useState(false);
+  const [repositories, setRepositories] = useState([]);
+  const [isVerified, setIsVerified] = useState(true);
+
+  const handleCodeReview = useCallback(async () => {
+    setIsCodeReviewPending(true);
+    // Code to perform code review goes here
+    setRepositories(['GitHub', 'GitLab', 'Bitbucket']);
+    setIsCodeReviewPending(false);
+    setIsCodeReviewed(true);
+  }, []);
+
+  return (
+    <div className="code-review-button">
+      <div className="review-status">
+        {isCodeReviewed ? (
+          <span className="reviewed">CODE REVIEWED</span>
+        ) : isCodeReviewPending ? (
+          <span className="pending">CODE REVIEW PENDING</span>
+        ) : (
+          <span className="pending">CODE REVIEW PENDING</span>
+        )}
+      </div>
+      <a className="review-link" href={codeReviewUrl}>
+        Review code
+      </a>
+      {repositories.map((repository) => (
+        <div className="repository" key={repository}>
+          {repository}
+        </div>
+      ))}
+      <div className="security-warning">
+        <span className="warning-icon">!</span>
+        <span className="warning-text">
+          Code review can only be viewed with the correct authentication
+        </span>
+      </div>
+      <div className="review-status-icon">
+        {isCodeReviewed ? (
+          <span className="checkmark">✓</span>
+        ) : (
+          <span className="cross-icon">×</span>
+        )}
+      </div>
+    </div>
+  );
+};
+
+const CodeReviewButtonAnimated = (props) => {
+  return (
+    <CodeReviewButton {...props}>
+      <div className="review-status">
+        {isCodeReviewed ? (
+          <span className="reviewed">CODE REVIEWED</span>
+        ) : isCodeReviewPending ? (
+          <span className="pending">CODE REVIEW PENDING</span>
+        ) : (
+          <span className="pending">CODE REVIEW PENDING</span>
+        )}
+      </div>
+      <a className="review-link" href={codeReviewUrl}>
+        Review code
+      </a>
+      {repositories.map((repository) => (
+        <div className="repository" key={repository}>
+          {repository}
+        </div>
+      ))}
+      <div className="security-warning">
+        <span className="warning-icon">!</span>
+        <span className="warning-text">
+          Code review can only be viewed with the correct authentication
+        </span>
+      </div>
+      <div className="review-status-icon">
+        {isCodeReviewed ? (
+          <span className="checkmark">✓</span>
+        ) : (
+          <span className="cross-icon">×</span>
+        )}
+      </div>
+    </CodeReviewButton>
+  );
+};
+
+export default CodeReviewButtonAnimated;
+```
+

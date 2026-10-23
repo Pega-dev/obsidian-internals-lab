@@ -1,6 +1,6 @@
 # HTML & React Renderer
 
-An Obsidian plugin that renders ` ```html ` and ` ```react ` fenced code blocks as live, interactive content inside your notes — in both Reading View and Live Preview.
+An Obsidian plugin that renders ` ```html ` and ` ```react ` fenced code blocks as live, interactive content inside your notes — in both Reading View and Live Preview. Also includes an **Animation Chat** sidebar that uses a local vision LLM to generate animated React components from screenshots.
 
 ---
 
@@ -9,6 +9,8 @@ An Obsidian plugin that renders ` ```html ` and ` ```react ` fenced code blocks 
 **HTML blocks** — write plain HTML with inline styles and scripts. The block renders as a live HTML element. Scripts run in the note's DOM context.
 
 **React blocks** — write JSX React components. The plugin transpiles them at render time and mounts them as fully interactive components. State, effects, and all React hooks work.
+
+**Animation Chat** — a right-sidebar chatbot. Drop or paste a screenshot, describe what you want, and a local vision LLM (Ollama / llama.cpp) generates the React code. Chat back to iterate. Hit Insert to drop the result into your active note as a ` ```react ` block.
 
 Both block types:
 - Render in **Reading View** (always shown rendered)
@@ -206,6 +208,48 @@ The plugin finds your entry component in this order:
 
 ---
 
+## Animation Chat
+
+Click the **✨ sparkles** ribbon icon to open the Animation Chat panel on the right sidebar.
+
+### Workflow
+
+1. Drop an image into the panel, paste it (`Ctrl+V`), or click to browse
+2. Optionally type a description, then hit **Send** (or just Send to auto-generate)
+3. The LLM returns React code — a live preview renders below the chat
+4. Continue chatting to refine: *"add a glow effect"*, *"use a dark background"*
+5. Click **⬆ Insert into note** to drop the code into your active note
+
+Click **Change image** in the header to load a different image and start a fresh conversation.
+
+### Requirements
+
+A local vision-capable model must be running:
+
+**Ollama:**
+```bash
+ollama serve
+ollama pull llava      # or moondream for faster inference
+```
+
+**llama.cpp server:**
+```bash
+./llama-server -m your-llava.gguf --mmproj your-mmproj.gguf
+```
+
+### Settings
+
+Go to **Settings → HTML & React Renderer**:
+
+| Setting | Default | Notes |
+|---------|---------|-------|
+| LLM server URL | `http://localhost:11434` | Ollama default; llama.cpp uses `http://localhost:8080` |
+| Server type | Ollama | Switch to `llama.cpp` if using the llama-server |
+| Model name | `llava` | Any vision model: `llava`, `llava:13b`, `moondream`, `qwen2-vl` |
+| System prompt | *(built-in)* | Customise the instructions sent before each request |
+
+---
+
 ## Notes
 
 **Internet required on first render.** React, ReactDOM, and Babel are loaded from a CDN on first use. After the first load they are cached for the rest of the session, so subsequent blocks render without network requests.
@@ -248,3 +292,12 @@ Check the Obsidian developer console (Ctrl+Shift+I) for the full error message. 
 
 **Changes to the note do not re-render the block**
 Move your cursor into the block and back out. This triggers a re-render in Live Preview.
+
+**Animation Chat — "LLM server error 400"**
+The model is running but the API format is wrong. Make sure **Server type** in Settings matches what you are running (Ollama vs llama.cpp). Also confirm the model is vision-capable (`llava`, `moondream`, `qwen2-vl`).
+
+**Animation Chat — generation takes a long time**
+Normal for large models running on CPU. Use `ollama ps` to check if your GPU is being used. Switching to `moondream` (smaller vision model) significantly reduces wait time.
+
+**Animation Chat — "No active note editor"**
+Open a note in the editor before clicking Insert. The panel inserts at the cursor position of the most recently focused markdown note.

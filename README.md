@@ -20,6 +20,47 @@ Reverse engineering workspace for Obsidian — decompiled bundles, static analys
 
 ---
 
+## Animation Chat (AI Code Generator)
+
+A right-sidebar chatbot that turns a screenshot or mockup into a live animated React component — powered by a local vision LLM (Ollama or llama.cpp).
+
+### How to use
+
+1. Click the **✨ sparkles** ribbon icon on the left sidebar — the Animation Chat panel opens on the right
+2. Drop an image, paste it (`Ctrl+V`), or click to browse
+3. Hit **Send** (or type a description first, e.g. *"make it dark themed with glowing borders"*)
+4. The LLM generates React code; a live preview appears below the chat
+5. Chat back to iterate: *"add a pulse animation"*, *"make the button bigger"*
+6. Hit **⬆ Insert into note** to drop the final code as a ` ```react ` block in the active note
+
+### Requirements
+
+A local vision-capable LLM must be running before you click Send:
+
+**Ollama (recommended):**
+```bash
+ollama serve          # keep this running
+ollama pull llava     # or moondream for faster results
+```
+
+**llama.cpp server:**
+```bash
+./llama-server -m your-llava.gguf --mmproj your-mmproj.gguf
+```
+
+### Settings
+
+Go to **Settings → HTML & React Renderer**:
+
+| Setting | Default | Description |
+|---------|---------|-------------|
+| LLM server URL | `http://localhost:11434` | Base URL of Ollama or llama.cpp |
+| Server type | `Ollama` | API format to use |
+| Model name | `llava` | Vision model (`llava`, `llava:13b`, `moondream`, `qwen2-vl`) |
+| System prompt | *(built-in)* | Instructions prepended to every request |
+
+---
+
 ## React Renderer Plugin
 
 A custom Obsidian plugin built directly from the reverse engineering findings. It renders ` ```react ` fenced code blocks as live, interactive React components inside notes — in both Reading View and Live Preview.
@@ -55,11 +96,12 @@ The React plugin replicates the same pattern that Obsidian uses internally for m
 ### Install
 
 ```bash
+mkdir -p "/path/to/your/vault/.obsidian/plugins/html-react-renderer"
 cp main.js manifest.json styles.css \
-  "/path/to/your/vault/.obsidian/plugins/html-renderer/"
+  "/path/to/your/vault/.obsidian/plugins/html-react-renderer/"
 ```
 
-Then: **Settings → Community plugins → turn off Safe Mode → enable HTML Renderer**
+Then: **Settings → Community plugins → turn off Safe Mode → enable HTML & React Renderer**
 
 ### Usage
 

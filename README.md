@@ -19,6 +19,10 @@ The project is finished. Everything is explained in **[WRITEUP.md](WRITEUP.md)**
 - [`reverse-engineering/version-diffs/`](reverse-engineering/version-diffs/): the 1.14.5 → 1.15.0 comparison, as a report and as JSON data.
 - [`reverse-engineering/tools/`](reverse-engineering/tools/): the two scripts that produce the comparison.
 
+## Found this useful?
+
+The project is finished, but if any of it helped you, please [open an issue](https://github.com/Pega-dev/obsidian-internals-lab/issues) to say so. It helps to know that someone is using it. Questions, corrections and ideas for follow-up work are welcome there too.
+
 ## Legal
 
 For personal and educational use only. Obsidian is proprietary software. This repository contains no Obsidian source code, but earlier commits include decompiled output. Keep the repository private, or rewrite its history before making it public. See [Obsidian's terms](https://obsidian.md/terms).

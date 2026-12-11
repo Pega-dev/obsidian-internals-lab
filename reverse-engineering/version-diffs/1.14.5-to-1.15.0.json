@@ -1,0 +1,1051 @@
+{
+ "counts": {
+  "left_classes": 1025,
+  "right_classes": 986,
+  "paired": 761,
+  "paired_with_changes": 25,
+  "unpaired_left": 35,
+  "unpaired_right": 8,
+  "labeled_left": 49,
+  "labeled_right": 49
+ },
+ "label_mismatch": [
+  {
+   "left": null,
+   "right": "PopoverSuggest"
+  },
+  {
+   "left": "PopoverSuggest",
+   "right": null
+  }
+ ],
+ "labeled_unpaired_left": [],
+ "labeled_unpaired_right": [],
+ "unpaired_left": [
+  {
+   "methods": [
+    "fail",
+    "info",
+    "message"
+   ]
+  },
+  {
+   "methods": [
+    "eq",
+    "toDOM"
+   ]
+  },
+  {
+   "methods": [
+    "load",
+    "static matchFilename",
+    "static matchLanguageName",
+    "static of"
+   ]
+  },
+  {
+   "methods": [
+    "column",
+    "countColumn",
+    "lineAt",
+    "lineIndent",
+    "simulatedBreak",
+    "textAfterPos"
+   ]
+  },
+  {
+   "methods": [
+    "baseIndent",
+    "baseIndentFor",
+    "continue",
+    "node",
+    "static create",
+    "textAfter"
+   ]
+  },
+  {
+   "methods": [
+    "eq",
+    "toDOM"
+   ]
+  },
+  {
+   "methods": [
+    "buildDeco",
+    "update"
+   ]
+  },
+  {
+   "methods": [
+    "allowsNesting",
+    "getIndent",
+    "static define"
+   ]
+  },
+  {
+   "methods": [
+    "advance",
+    "emitToken",
+    "finish",
+    "finishChunk",
+    "lineAfter",
+    "moveRangeIndex",
+    "nextLine",
+    "parseLine",
+    "skipGapsTo",
+    "stopAt"
+   ]
+  },
+  {
+   "methods": [
+    "add",
+    "delete",
+    "get"
+   ]
+  },
+  {
+   "methods": [
+    "get",
+    "invalidate",
+    "precompute"
+   ]
+  },
+  {
+   "methods": [
+    "addOption",
+    "getValue",
+    "onChange",
+    "setValue"
+   ]
+  },
+  {
+   "methods": [
+    "getTitle",
+    "populateRegions"
+   ]
+  },
+  {
+   "methods": [
+    "getTitle",
+    "populateRegions"
+   ]
+  },
+  {
+   "methods": [
+    "getTitle",
+    "onClose"
+   ]
+  },
+  {
+   "methods": [
+    "back",
+    "backToLogin",
+    "createVault",
+    "goTo",
+    "isDirectory",
+    "openVault",
+    "showError",
+    "unload"
+   ]
+  },
+  {
+   "methods": [
+    "addButton",
+    "onClick",
+    "setIcon",
+    "setTitle",
+    "setWarning"
+   ]
+  },
+  {
+   "methods": [
+    "backUp",
+    "column",
+    "current",
+    "eat",
+    "eatSpace",
+    "eatWhile",
+    "eol",
+    "indentation",
+    "match",
+    "next",
+    "peek",
+    "skipTo",
+    "skipToEnd",
+    "sol"
+   ]
+  },
+  {
+   "methods": [
+    "_getLinkpathDest",
+    "getCache",
+    "getLinkpathDest",
+    "getLinktextDest",
+    "has",
+    "load"
+   ]
+  },
+  {
+   "methods": [
+    "getGraphData",
+    "onExitExpand",
+    "onExpand",
+    "onGlobalGraph",
+    "onNavigated",
+    "onNodeClick",
+    "onResize",
+    "updateOptions"
+   ]
+  },
+  {
+   "methods": [
+    "getOuterEl",
+    "init",
+    "onItemClick",
+    "onNavigated",
+    "updateOptions"
+   ]
+  },
+  {
+   "methods": [
+    "onSelfClick",
+    "render"
+   ]
+  },
+  {
+   "methods": [
+    "renderFile",
+    "renderFolder",
+    "renderTree",
+    "setActiveItem"
+   ]
+  },
+  {
+   "methods": [
+    "onSelfClick",
+    "render",
+    "setActive"
+   ]
+  },
+  {
+   "methods": [
+    "highlightLine",
+    "renderOutline"
+   ]
+  },
+  {
+   "methods": [
+    "highlightLine",
+    "onItemClick",
+    "onNavigated",
+    "updateOptions"
+   ]
+  },
+  {
+   "methods": [
+    "close",
+    "onClose",
+    "onOpen",
+    "open"
+   ]
+  },
+  {
+   "methods": [
+    "close",
+    "onOpen",
+    "showPasswordCorrect",
+    "showPasswordRequired",
+    "tryUnlockSite"
+   ]
+  },
+  {
+   "methods": [
+    "_postProcess",
+    "loadEmbed",
+    "onCheckboxClick",
+    "onExternalLinkClick",
+    "onExternalLinkRightClick",
+    "onFoldChange",
+    "onInternalLinkClick",
+    "onInternalLinkDrag",
+    "onInternalLinkMouseover",
+    "onInternalLinkRightClick",
+    "onQueryClick",
+    "onRenderComplete",
+    "onScroll",
+    "onTagClick",
+    "postProcess",
+    "renderContent"
+   ]
+  },
+  {
+   "methods": [
+    "loadFile",
+    "navigateSubpath",
+    "onResize",
+    "onScroll",
+    "scrollToLoc"
+   ]
+  },
+  {
+   "methods": [
+    "getCachedResults",
+    "onDocumentClick",
+    "onKeydown",
+    "renderSuggestion",
+    "selectSuggestion",
+    "updateOptions",
+    "updateSearch"
+   ]
+  },
+  {
+   "methods": [
+    "addLinkToSiteRoot",
+    "applyCss",
+    "closeRenderer",
+    "currentFilepath",
+    "load",
+    "loadFromUrl",
+    "navigate",
+    "on",
+    "onNavigated",
+    "onPublishRendererClick",
+    "onResize",
+    "onSlidingWindowScroll",
+    "parseUrl",
+    "registerMarkdownCodeBlockProcessor",
+    "registerMarkdownPostProcessor",
+    "scrollToWindow",
+    "setNoIndex",
+    "setTheme",
+    "toggleNotFound",
+    "trigger",
+    "updateSlidingWindow"
+   ]
+  },
+  {
+   "methods": [
+    "encodeFilepath",
+    "getConfig",
+    "getInternalUrl",
+    "getPathSuffix",
+    "getPublicHref",
+    "getSiteLogoUrl",
+    "getSiteName",
+    "isCustomDomain",
+    "loadCache",
+    "loadMarkdownFile",
+    "loadOptions"
+   ]
+  },
+  {
+   "methods": [
+    "emptyTopLevelFilter",
+    "save",
+    "updateQuery"
+   ]
+  },
+  {
+   "methods": [
+    "removeChild",
+    "renderChildren",
+    "replaceChild",
+    "serialize"
+   ]
+  }
+ ],
+ "unpaired_right": [
+  {
+   "methods": [
+    "static after",
+    "static before"
+   ]
+  },
+  {
+   "methods": [
+    "hide",
+    "isSheet",
+    "show"
+   ]
+  },
+  {
+   "methods": [
+    "static addQuery",
+    "static decodeUrl",
+    "static decodeUrlQuery",
+    "static encodeUrlQuery"
+   ]
+  },
+  {
+   "methods": [
+    "attachDom",
+    "close",
+    "detachDom",
+    "getItems",
+    "getSuggestions",
+    "onDismiss",
+    "onInputChange",
+    "openAt",
+    "renderSuggestion",
+    "setItems"
+   ]
+  },
+  {
+   "methods": [
+    "expand",
+    "needsRender",
+    "render",
+    "setCollapsedState",
+    "setFilterCount"
+   ]
+  },
+  {
+   "methods": [
+    "attachReorder",
+    "clearSpringLoad",
+    "display",
+    "getGroups",
+    "getMoveDestinations",
+    "getReorderLists",
+    "holdRow",
+    "holdScrollHeight",
+    "isSheet",
+    "moveRow",
+    "moveToSection",
+    "placeChild",
+    "resetSection",
+    "save",
+    "scrollEl",
+    "springLoadAt",
+    "updateQuery"
+   ]
+  },
+  {
+   "methods": [
+    "createRow",
+    "getParent",
+    "renderRow",
+    "setParent",
+    "static fromParsedQueryFilter",
+    "static rootFromParsedQueryFilter"
+   ]
+  },
+  {
+   "methods": [
+    "addFilter",
+    "addFilterGroup",
+    "childCount",
+    "createConjunctionButton",
+    "createConjunctionDropdown",
+    "dropEmptyFilter",
+    "getChildGroups",
+    "getRoot",
+    "indexOfChild",
+    "insertChild",
+    "pruneIfEmpty",
+    "removeChild",
+    "renderChildren",
+    "renderConjunction",
+    "replaceChild",
+    "serialize",
+    "setConjunction",
+    "showActionsMenu",
+    "takeChild"
+   ]
+  }
+ ],
+ "changes": [
+  {
+   "label": "BasesViewConfig",
+   "label_left": "BasesViewConfig",
+   "label_right": "BasesViewConfig",
+   "min_left": "e",
+   "min_right": "nu",
+   "pair_jaccard": 0.95,
+   "methods_left": 20,
+   "methods_right": 21,
+   "removed": [],
+   "added": [
+    {
+     "name": "getShownCount",
+     "kind": "method",
+     "documented": false
+    }
+   ],
+   "renamed": []
+  },
+  {
+   "label": "FileManager",
+   "label_left": "FileManager",
+   "label_right": "FileManager",
+   "min_left": "e",
+   "min_right": "dv",
+   "pair_jaccard": 0.97,
+   "methods_left": 30,
+   "methods_right": 31,
+   "removed": [],
+   "added": [
+    {
+     "name": "insertIntoHeadingSection",
+     "kind": "method",
+     "documented": false
+    }
+   ],
+   "renamed": []
+  },
+  {
+   "label": "MarkdownView",
+   "label_left": "MarkdownView",
+   "label_right": "MarkdownView",
+   "min_left": "t",
+   "min_right": "at",
+   "pair_jaccard": 0.98,
+   "methods_left": 55,
+   "methods_right": 56,
+   "removed": [],
+   "added": [
+    {
+     "name": "showSource",
+     "kind": "method",
+     "documented": false
+    }
+   ],
+   "renamed": []
+  },
+  {
+   "label": "PopoverSuggest",
+   "label_left": "PopoverSuggest",
+   "label_right": null,
+   "min_left": "t",
+   "min_right": "ts",
+   "pair_jaccard": 0.7,
+   "methods_left": 23,
+   "methods_right": 16,
+   "removed": [
+    {
+     "name": "attachDom",
+     "kind": "method",
+     "documented": false
+    },
+    {
+     "name": "detachDom",
+     "kind": "method",
+     "documented": false
+    },
+    {
+     "name": "getItems",
+     "kind": "method",
+     "documented": false
+    },
+    {
+     "name": "getSuggestions",
+     "kind": "method",
+     "documented": false
+    },
+    {
+     "name": "onInputChange",
+     "kind": "method",
+     "documented": false
+    },
+    {
+     "name": "renderSuggestion",
+     "kind": "method",
+     "documented": true
+    },
+    {
+     "name": "setItems",
+     "kind": "method",
+     "documented": false
+    }
+   ],
+   "added": [],
+   "renamed": []
+  },
+  {
+   "label": null,
+   "label_left": null,
+   "label_right": null,
+   "min_left": "t",
+   "min_right": "c1",
+   "pair_jaccard": 0.75,
+   "methods_left": 15,
+   "methods_right": 20,
+   "removed": [],
+   "added": [
+    {
+     "name": "hasRightInputValue",
+     "kind": "method",
+     "documented": false
+    },
+    {
+     "name": "remove",
+     "kind": "method",
+     "documented": false
+    },
+    {
+     "name": "setModeButtonState",
+     "kind": "method",
+     "documented": false
+    },
+    {
+     "name": "showActionsMenu",
+     "kind": "method",
+     "documented": false
+    },
+    {
+     "name": "toggleAdvancedMode",
+     "kind": "method",
+     "documented": false
+    }
+   ],
+   "renamed": []
+  },
+  {
+   "label": null,
+   "label_left": null,
+   "label_right": null,
+   "min_left": "t",
+   "min_right": "Vd",
+   "pair_jaccard": 0.92,
+   "methods_left": 37,
+   "methods_right": 38,
+   "removed": [
+    {
+     "name": "getWidgetForIdent",
+     "kind": "method",
+     "documented": false
+    }
+   ],
+   "added": [
+    {
+     "name": "evaluateProperty",
+     "kind": "method",
+     "documented": false
+    },
+    {
+     "name": "getWidgetForProperty",
+     "kind": "method",
+     "documented": false
+    }
+   ],
+   "renamed": []
+  },
+  {
+   "label": null,
+   "label_left": null,
+   "label_right": null,
+   "min_left": "t",
+   "min_right": "eW",
+   "pair_jaccard": 0.57,
+   "methods_left": 4,
+   "methods_right": 7,
+   "removed": [],
+   "added": [
+    {
+     "name": "copyMathJaxStylesheet",
+     "kind": "method",
+     "documented": false
+    },
+    {
+     "name": "printToPdfDesktop",
+     "kind": "method",
+     "documented": false
+    },
+    {
+     "name": "printToPdfMobile",
+     "kind": "method",
+     "documented": false
+    }
+   ],
+   "renamed": []
+  },
+  {
+   "label": null,
+   "label_left": null,
+   "label_right": null,
+   "min_left": "e",
+   "min_right": "G3",
+   "pair_jaccard": 0.4,
+   "methods_left": 2,
+   "methods_right": 5,
+   "removed": [],
+   "added": [
+    {
+     "name": "createPage",
+     "kind": "method",
+     "documented": false
+    },
+    {
+     "name": "filterCount",
+     "kind": "get",
+     "documented": false
+    },
+    {
+     "name": "hasError",
+     "kind": "get",
+     "documented": false
+    }
+   ],
+   "renamed": []
+  },
+  {
+   "label": null,
+   "label_left": null,
+   "label_right": null,
+   "min_left": "t",
+   "min_right": "kE",
+   "pair_jaccard": 0.94,
+   "methods_left": 29,
+   "methods_right": 31,
+   "removed": [],
+   "added": [
+    {
+     "name": "showSource",
+     "kind": "method",
+     "documented": false
+    },
+    {
+     "name": "writeData",
+     "kind": "method",
+     "documented": false
+    }
+   ],
+   "renamed": []
+  },
+  {
+   "label": null,
+   "label_left": null,
+   "label_right": null,
+   "min_left": "e",
+   "min_right": "ou",
+   "pair_jaccard": 0.9,
+   "methods_left": 18,
+   "methods_right": 20,
+   "removed": [],
+   "added": [
+    {
+     "name": "isSheet",
+     "kind": "get",
+     "documented": false
+    },
+    {
+     "name": "stopWatchingResize",
+     "kind": "method",
+     "documented": false
+    }
+   ],
+   "renamed": []
+  },
+  {
+   "label": null,
+   "label_left": null,
+   "label_right": null,
+   "min_left": "l",
+   "min_right": null,
+   "pair_jaccard": 0.85,
+   "methods_left": 13,
+   "methods_right": 11,
+   "removed": [
+    {
+     "name": "static remove",
+     "kind": "method",
+     "documented": false
+    },
+    {
+     "name": "static saveFn",
+     "kind": "method",
+     "documented": false
+    }
+   ],
+   "added": [],
+   "renamed": []
+  },
+  {
+   "label": null,
+   "label_left": null,
+   "label_right": null,
+   "min_left": "e",
+   "min_right": "mP",
+   "pair_jaccard": 0.82,
+   "methods_left": 9,
+   "methods_right": 11,
+   "removed": [],
+   "added": [
+    {
+     "name": "getTabGroup",
+     "kind": "method",
+     "documented": false
+    },
+    {
+     "name": "moveTab",
+     "kind": "method",
+     "documented": false
+    }
+   ],
+   "renamed": []
+  },
+  {
+   "label": null,
+   "label_left": null,
+   "label_right": null,
+   "min_left": "t",
+   "min_right": "xa",
+   "pair_jaccard": 0.8,
+   "methods_left": 8,
+   "methods_right": 10,
+   "removed": [],
+   "added": [
+    {
+     "name": "saving",
+     "kind": "get",
+     "documented": false
+    },
+    {
+     "name": "writeData",
+     "kind": "method",
+     "documented": false
+    }
+   ],
+   "renamed": []
+  },
+  {
+   "label": null,
+   "label_left": null,
+   "label_right": null,
+   "min_left": "h",
+   "min_right": null,
+   "pair_jaccard": 0.71,
+   "methods_left": 7,
+   "methods_right": 5,
+   "removed": [
+    {
+     "name": "static cancel",
+     "kind": "method",
+     "documented": false
+    },
+    {
+     "name": "static run",
+     "kind": "method",
+     "documented": false
+    }
+   ],
+   "added": [],
+   "renamed": []
+  },
+  {
+   "label": null,
+   "label_left": null,
+   "label_right": null,
+   "min_left": "e",
+   "min_right": "iv",
+   "pair_jaccard": 0.98,
+   "methods_left": 44,
+   "methods_right": 45,
+   "removed": [],
+   "added": [
+    {
+     "name": "finishAnimations",
+     "kind": "method",
+     "documented": false
+    }
+   ],
+   "renamed": []
+  },
+  {
+   "label": null,
+   "label_left": null,
+   "label_right": null,
+   "min_left": "t",
+   "min_right": "A_",
+   "pair_jaccard": 0.96,
+   "methods_left": 24,
+   "methods_right": 25,
+   "removed": [],
+   "added": [
+    {
+     "name": "showSource",
+     "kind": "method",
+     "documented": false
+    }
+   ],
+   "renamed": []
+  },
+  {
+   "label": null,
+   "label_left": null,
+   "label_right": null,
+   "min_left": "e",
+   "min_right": "ff",
+   "pair_jaccard": 0.96,
+   "methods_left": 23,
+   "methods_right": 24,
+   "removed": [],
+   "added": [
+    {
+     "name": "afterPixiLoad",
+     "kind": "method",
+     "documented": false
+    }
+   ],
+   "renamed": []
+  },
+  {
+   "label": null,
+   "label_left": null,
+   "label_right": null,
+   "min_left": "t",
+   "min_right": "tP",
+   "pair_jaccard": 0.96,
+   "methods_left": 22,
+   "methods_right": 23,
+   "removed": [],
+   "added": [
+    {
+     "name": "writePluginFiles",
+     "kind": "method",
+     "documented": false
+    }
+   ],
+   "renamed": []
+  },
+  {
+   "label": null,
+   "label_left": null,
+   "label_right": null,
+   "min_left": "e",
+   "min_right": "o",
+   "pair_jaccard": 0.88,
+   "methods_left": 7,
+   "methods_right": 8,
+   "removed": [],
+   "added": [
+    {
+     "name": "static instance",
+     "kind": "get",
+     "documented": false
+    }
+   ],
+   "renamed": []
+  },
+  {
+   "label": null,
+   "label_left": null,
+   "label_right": null,
+   "min_left": "e",
+   "min_right": "Xo",
+   "pair_jaccard": 0.86,
+   "methods_left": 7,
+   "methods_right": 6,
+   "removed": [
+    {
+     "name": "scrollEl",
+     "kind": "get",
+     "documented": false
+    }
+   ],
+   "added": [],
+   "renamed": []
+  },
+  {
+   "label": null,
+   "label_left": null,
+   "label_right": null,
+   "min_left": "d",
+   "min_right": null,
+   "pair_jaccard": 0.86,
+   "methods_left": 7,
+   "methods_right": 6,
+   "removed": [
+    {
+     "name": "static onMatchRender",
+     "kind": "method",
+     "documented": false
+    }
+   ],
+   "added": [],
+   "renamed": []
+  },
+  {
+   "label": null,
+   "label_left": null,
+   "label_right": null,
+   "min_left": "l",
+   "min_right": "fh",
+   "pair_jaccard": 0.83,
+   "methods_left": 6,
+   "methods_right": 5,
+   "removed": [
+    {
+     "name": "toString",
+     "kind": "accessor",
+     "documented": false
+    }
+   ],
+   "added": [],
+   "renamed": []
+  },
+  {
+   "label": null,
+   "label_left": null,
+   "label_right": null,
+   "min_left": "e",
+   "min_right": "o",
+   "pair_jaccard": 0.82,
+   "methods_left": 16,
+   "methods_right": 15,
+   "removed": [
+    {
+     "name": "setGlobalFilters",
+     "kind": "method",
+     "documented": false
+    }
+   ],
+   "added": [],
+   "renamed": [
+    {
+     "from": "setViewFilters",
+     "to": "setFilters",
+     "body_similarity": 1.0
+    }
+   ]
+  },
+  {
+   "label": null,
+   "label_left": null,
+   "label_right": null,
+   "min_left": "t",
+   "min_right": "lP",
+   "pair_jaccard": 0.75,
+   "methods_left": 3,
+   "methods_right": 4,
+   "removed": [],
+   "added": [
+    {
+     "name": "updateCode",
+     "kind": "method",
+     "documented": false
+    }
+   ],
+   "renamed": []
+  },
+  {
+   "label": null,
+   "label_left": null,
+   "label_right": null,
+   "min_left": "t",
+   "min_right": "tI",
+   "pair_jaccard": 0.67,
+   "methods_left": 3,
+   "methods_right": 2,
+   "removed": [
+    {
+     "name": "setResultCount",
+     "kind": "method",
+     "documented": false
+    }
+   ],
+   "added": [],
+   "renamed": []
+  }
+ ]
+}
